@@ -1,0 +1,36 @@
+ .section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.outer-div{
+    padding: 10px 90px;
+    border-radius: 70px;
+    border: 3px solid rgba(100, 108, 255, 0.5);
+    background-color: transparent;
+}
+
+button{
+    padding: 35px 30px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 5px solid rgb(228, 220, 220);
+    font-size: 20px;
+    position: relative;
+    right: 80px;
+    color: aliceblue;
+    font-weight: 600;
+}
+
+.on{
+    background-color: lab(36.2% -43.37 41.86);
+    transform: translate(154px);
+}
+
+.off{
+    background-color: red;
+    transform: translate(0px);
+} 
+ 
